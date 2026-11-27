@@ -117,7 +117,7 @@ window.PEOPLE_DATA = {
     name: "ВЕРА КЛЯЙН",
     photo: "assets/images/actors/vera-klyayn.jpg",
     href: "/people/vera-klyayn.html",
-    groups: ["troupe"]
+    groups: ["guest"]
   },
 
 

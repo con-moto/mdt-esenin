@@ -1,6 +1,6 @@
 window.EVENTS_DATA = {
   "cherry-orchard": { 
-    title: "Вишнёвый сад",
+    title: "ВИШНЁВЫЙ САД",
     breadcrumbTitle: "Вишнёвый сад",
     genre: "ИММЕРСИВНАЯ КОМЕДИЯ ЖИЗНИ",
     quote: "«... скорей бы изменилась как-нибудь наша нескладная, несчастливая жизнь...»",
@@ -60,6 +60,10 @@ window.EVENTS_DATA = {
       },
       {
         actorId: "nastya-ryzhynskaya",
+        role: "Аня, её дочь, 17 лет"
+      },
+      {
+        actorId: "katya-kovalevskaya",
         role: "Аня, её дочь, 17 лет"
       },
       {
@@ -1045,6 +1049,18 @@ window.EVENTS_DATA = {
     actorId: "taya-kapitalova",
     role:
       "Епископ (кардинал) Уинчестерский / Леди Грей (Елизавета)"
+  },
+
+  {
+    actorId: "katya-kovalevskaya",
+    role:
+      "Епископ (кардинал) Уинчестерский / Леди Грей (Елизавета)"
+  },
+
+  {
+    actorId: "irina-krasovskaya",
+    role:
+      "Некто"
   }
 ],
     creatorsColumns: [
@@ -1289,6 +1305,10 @@ window.EVENTS_DATA = {
       },
       {
         actorId: "olga-goncharova",
+        role: "Марфа Петровна"
+      },
+      {
+        actorId: "irina-krasovskaya",
         role: "Марфа Петровна"
       }
     ],
@@ -2077,10 +2097,6 @@ window.EVENTS_DATA = {
       {
         actorId: "elisey-smolin",
         role: "Король / Делец / Лис"
-      },
-      {
-        actorId: "ilya-alaev",
-        role: "Родриго"
       }
     ],
     creatorsColumns: [
