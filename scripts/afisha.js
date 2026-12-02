@@ -57,7 +57,7 @@ const performancesDecember = [
     mapUrl:
       "https://yandex.ru/maps/org/usadba_vorontsovoy_mukhinoy/198224388711/?ll=37.672063%2C55.772380&z=19.2",
     ticketUrl:
-      "https://iframeab-pre6144.intickets.ru/seance/77638131/",
+      "https://iframeab-pre6144.intickets.ru/seance/78417562/",
     pageUrl: "repertoire/twelve-chairs.html",
   },
 
