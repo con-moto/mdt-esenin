@@ -168,7 +168,7 @@ const performancesDecember = [
 
   {
     type: "performance",
-    eventKey: "alice-in-wonderland",
+    eventKey: "alice-wonderland",
     title: "АЛИСА В СТРАНЕ ЧУДЕС",
     isTour: true,
     date: "2026-12-27",
@@ -179,8 +179,8 @@ const performancesDecember = [
     mapUrl:
       "https://yandex.ru/maps/?text=%D0%9C%D1%83%D0%BD%D0%B8%D1%86%D0%B8%D0%BF%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D1%8B%D0%B9%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%20%D0%B3.%20%D0%A0%D1%8F%D0%B7%D0%B0%D0%BD%D1%8C%2C%20%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%BC%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2068%2F2",
     ticketUrl:
-      "https://www.tbank.ru/gorod/afisha/ryazan/theatres/alisa-v-strane-chudes-691102/widget/?slotId=5562213",
-    pageUrl: "",
+      "https://widget.kassir.ru/?type=E&key=9e5cb67e-c08b-9839-87fe-2faeb6b75afc&domain=rzn.kassir.ru&id=5843866",
+    pageUrl: "repertoire/alice-wonderland.html",
   },
 
 
@@ -222,7 +222,7 @@ const performancesDecember = [
 
   {
     type: "performance",
-    eventKey: "alice-in-wonderland",
+    eventKey: "alice-wonderland",
     title: "АЛИСА В СТРАНЕ ЧУДЕС",
     isTour: true,
     date: "2026-12-29",
@@ -234,7 +234,7 @@ const performancesDecember = [
       "https://yandex.ru/maps/?text=%D0%94%D0%9A%20%D0%93%D0%90%D0%97%2C%20%D0%B3.%20%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9%20%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C%20%D1%83%D0%BB.%20%D0%93%D0%B5%D1%80%D0%BE%D1%8F%20%D0%AE%D1%80%D0%B8%D1%8F%20%D0%A1%D0%BC%D0%B8%D1%80%D0%BD%D0%BE%D0%B2%D0%B0%2C%2012",
     ticketUrl:
       "https://nn.kassir.ru/teatr/alisa-v-strane-chudes-44?ysclid=mw3br5mmxb532596908",
-    pageUrl: "",
+    pageUrl: "repertoire/alice-wonderland.html",
   },
 
 
@@ -257,14 +257,51 @@ const performancesDecember = [
 ];
 
 
+
 const performancesJanuary = [
+  {
+    type: "performance",
+    eventKey: "alice-wonderland",
+    title: "АЛИСА В СТРАНЕ ЧУДЕС",
+    isTour: true,
+    date: "2027-01-06",
+    time: "11:00",
+    description: "Сказочное приключение",
+    address:
+      "Дворец культуры «Металлист» (г. Тверь, шоссе Петербургское, 39)",
+    mapUrl:
+      "https://yandex.ru/maps/?text=%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D1%8B%20%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%81%D1%82%C2%BB%2C%20%D1%88%D0%BE%D1%81%D1%81%D0%B5%20%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B5%2C%2039%2C%20%D0%A2%D0%B2%D0%B5%D1%80%D1%8C",
+    ticketUrl:
+      "https://www.koncerttver.ru/afisha/alisa-v-strane-chudes/",
+    pageUrl: "repertoire/alice-wonderland.html",
+  },
+
+
+  {
+    type: "performance",
+    eventKey: "evenings-dikanka",
+    title: "ВЕЧЕРА НА ХУТОРЕ БЛИЗ ДИКАНЬКИ",
+    isTour: true,
+    date: "2027-01-06",
+    time: "18:30",
+    description: "Комедия-фантасмагория",
+    address:
+      "Дворец культуры «Металлист» (г. Тверь, шоссе Петербургское, 39)",
+    mapUrl:
+      "https://yandex.ru/maps/?text=%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86%20%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D1%8B%20%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%81%D1%82%C2%BB%2C%20%D1%88%D0%BE%D1%81%D1%81%D0%B5%20%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B5%2C%2039%2C%20%D0%A2%D0%B2%D0%B5%D1%80%D1%8C",
+    ticketUrl:
+      "https://www.koncerttver.ru/afisha/vechera-na-khutore-bliz-dikanki-2027/",
+    pageUrl: "repertoire/evenings-dikanka.html",
+  },
+
+
   {
     type: "performance",
     eventKey: "alice-wonderland",
     title: "АЛИСА В НОВОГОДНЕЙ СТРАНЕ ЧУДЕС",
     date: "2027-01-08",
     time: "12:00",
-    description: "Новогоднее приключение",
+    description: "Сказочное приключение",
     address:
       "Особняк Мухиных XVIII века (м. Бауманская, ул. Спартаковская, д. 9, стр. 3)",
     mapUrl:
@@ -280,7 +317,7 @@ const performancesJanuary = [
     title: "АЛИСА В НОВОГОДНЕЙ СТРАНЕ ЧУДЕС",
     date: "2027-01-08",
     time: "15:00",
-    description: "Новогоднее приключение",
+    description: "Сказочное приключение",
     address:
       "Особняк Мухиных XVIII века (м. Бауманская, ул. Спартаковская, д. 9, стр. 3)",
     mapUrl:
@@ -288,7 +325,110 @@ const performancesJanuary = [
     ticketUrl: "https://bilet.mos.ru/event/749542257/",
     pageUrl: "repertoire/alice-wonderland.html",
   },
+
+
+  {
+    type: "performance",
+    eventKey: "karamazovs",
+    title: "КараМазовы",
+    date: "2027-01-18",
+    time: "19:00",
+    description: "Иммерсивная драма в двух линиях",
+    address:
+      "Особняк Мухиных XVIII века (м. Бауманская, ул. Спартаковская, д. 9, стр. 3)",
+    mapUrl:
+      "https://yandex.ru/maps/org/usadba_vorontsovoy_mukhinoy/198224388711/?ll=37.672063%2C55.772380&z=19.2",
+    ticketUrl:
+      "https://iframeab-pre6144.intickets.ru/seance/78622622/",
+    pageUrl: "repertoire/karamazovs.html",
+  },
+
+
+  {
+    type: "performance",
+    eventKey: "anna-karenina",
+    title: "КАРЕНИНА. МОНОЛОГ ДЛИНОЮ В ЖИЗНЬ",
+    isPremiere: true,
+    date: "2027-01-21",
+    time: "19:00",
+    description: "Моноспектакль-исповедь",
+    address:
+      "Особняк Борисовских-Толстых XVIII века (ДК Гайдаровец, м. Курская, ул. Земляной вал, д.27, стр.3. Код калитки: 213к4833)",
+    mapUrl:
+      "https://yandex.ru/maps/org/glavny_dom_usadby_tolstogo_borisovskikh/197433904501/?ll=37.658903%2C55.759100&z=15",
+    ticketUrl: "ticket-soon.html",
+    pageUrl: "repertoire/anna-karenina.html",
+  },
+
+
+  {
+    type: "performance",
+    eventKey: "notes-of-a-madman",
+    title: "ЗАПИСКИ СУМАСШЕДШЕГО. В ОЖИДАНИИ ГО...",
+    date: "2027-01-22",
+    time: "19:00",
+    description: "Сюрреалистическая трагикомедия",
+    address:
+      "Особняк Борисовских-Толстых XVIII века (ДК Гайдаровец, м. Курская, ул. Земляной вал, д.27, стр.3. Код калитки: 213к4833)",
+    mapUrl:
+      "https://yandex.ru/maps/org/glavny_dom_usadby_tolstogo_borisovskikh/197433904501/?ll=37.658903%2C55.759100&z=15",
+    ticketUrl:
+      "https://iframeab-pre6144.intickets.ru/seance/78622207/",
+    pageUrl: "repertoire/notes-of-a-madman.html",
+  },
+
+
+  {
+    type: "performance",
+    eventKey: "pushkin-tragedies",
+    title: "НеМаленькие трагедии Пушкина",
+    date: "2027-01-25",
+    time: "19:00",
+    description: "Иммерсивный ванитас",
+    address:
+      "Особняк Мухиных XVIII века (м. Бауманская, ул. Спартаковская, д. 9, стр. 3)",
+    mapUrl:
+      "https://yandex.ru/maps/org/usadba_vorontsovoy_mukhinoy/198224388711/?ll=37.672063%2C55.772380&z=19.2",
+    ticketUrl:
+      "https://iframeab-pre6144.intickets.ru/seance/78622603/",
+    pageUrl: "repertoire/pushkin-tragedies.html",
+  },
+
+
+  {
+    type: "performance",
+    eventKey: "cherry-orchard",
+    title: "ВИШНЁВЫЙ САД",
+    isPremiere: true,
+    date: "2027-01-27",
+    time: "19:00",
+    description: "Иммерсивная драма",
+    address:
+      "Арт-кластер «Творческие Люди» (Флигель усадьбы Коншиных, м. Таганская, ул. Станиславского, д. 15)",
+    mapUrl:
+      "https://yandex.ru/maps/?text=%D0%A4%D0%BB%D0%B8%D0%B3%D0%B5%D0%BB%D1%8C%20%D1%83%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D1%8B%20%D0%9A%D0%BE%D0%BD%D1%88%D0%B8%D0%BD%D1%8B%D1%85%2C%20%D1%83%D0%BB.%20%D0%A1%D1%82%D0%B0%D0%BD%D0%B8%D1%81%D0%BB%D0%B0%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%2C%20%D0%B4.%2015%2C%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+    ticketUrl:
+      "https://iframeab-pre6144.intickets.ru/seance/78622599/",
+    pageUrl: "repertoire/cherry-orchard.html",
+  },
+
+
+  {
+    type: "performance",
+    eventKey: "hero-of-our-time",
+    title: "ГЕРОЙ НАШЕГО ВРЕМЕНИ?",
+    date: "2027-01-30",
+    time: "19:00",
+    description: "Мистическая драма",
+    address:
+      "Арт-кластер «Творческие Люди» (Флигель усадьбы Коншиных, м. Таганская, ул. Станиславского, д. 15)",
+    mapUrl:
+      "https://yandex.ru/maps/?text=%D0%A4%D0%BB%D0%B8%D0%B3%D0%B5%D0%BB%D1%8C%20%D1%83%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D1%8B%20%D0%9A%D0%BE%D0%BD%D1%88%D0%B8%D0%BD%D1%8B%D1%85%2C%20%D1%83%D0%BB.%20%D0%A1%D1%82%D0%B0%D0%BD%D0%B8%D1%81%D0%BB%D0%B0%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%2C%20%D0%B4.%2015%2C%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+    ticketUrl: "ticket-soon.html",
+    pageUrl: "repertoire/hero-of-our-time.html",
+  },
 ];
+
 
 
 const openDateTicket = [
