@@ -130,6 +130,23 @@ const performancesDecember = [
     pageUrl: "repertoire/anna-karenina.html",
   },
 
+  {
+    type: "performance",
+    eventKey: "mansion",
+    title: "ОСОБНЯК. ОТ МИСТИКИ ДО РЕАЛЬНОСТИ",
+    date: "2026-12-20",
+    time: "16:00",
+    description:
+      "Иммерсивная экскурсия в диалогах с призраком",
+    address:
+      "Особняк Мухиных XVIII века (м. Бауманская, ул. Спартаковская, д. 9, стр. 3)",
+    mapUrl:
+      "https://yandex.ru/maps/org/usadba_vorontsovoy_mukhinoy/198224388711/?ll=37.672063%2C55.772380&z=19.2",
+    ticketUrl:
+      "https://iframeab-pre6144.intickets.ru/seance/78798602/",
+    pageUrl: "repertoire/mansion.html",
+  },
+
 
   {
     type: "performance",
@@ -144,7 +161,7 @@ const performancesDecember = [
     mapUrl:
       "https://yandex.ru/maps/org/usadba_vorontsovoy_mukhinoy/198224388711/?ll=37.672063%2C55.772380&z=19.2",
     ticketUrl:
-      "https://iframeab-pre6144.intickets.ru/event/69529299/",
+      "tickets-sold-out.html",
     pageUrl: "repertoire/mansion.html",
   },
 
